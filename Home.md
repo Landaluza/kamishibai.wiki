@@ -1,1 +1,1 @@
-Welcome to the kamishibai wiki!
+Seguimiento de desarrollo.
