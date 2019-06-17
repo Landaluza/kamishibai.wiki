@@ -1,1 +1,1 @@
-Foote. Se puede personalizar.
+Footer. Se puede personalizar.
